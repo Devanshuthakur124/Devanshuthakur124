@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Devanshu Thakur</h1>
-<h3 align="center">A passionate developer.</h3>
+<h3 align="center">A Passionate Engineer</h3>
 
 - 📫 How to reach me **devanshuthakur124@gmail.com**
 
